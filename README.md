@@ -1,0 +1,2 @@
+# AlashMobileForum.su
+Для форума
